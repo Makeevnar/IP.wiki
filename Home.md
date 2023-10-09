@@ -1,3 +1,4 @@
-Привет из Канска!
-http://makeevnar.github.io/ip/lab1/lab1.html
-http://makeevnar.github.io/ip/lab2/journal.html
+#Привет из Канска!
+
+https://makeevnar.github.io/ip/lab1/lab1.html
+https://makeevnar.github.io/ip/lab2/journal.html
